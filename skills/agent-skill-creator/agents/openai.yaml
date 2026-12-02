@@ -1,0 +1,4 @@
+interface:
+  display_name: "Créateur d'Agent Skills"
+  short_description: "Crée, audite et teste des Agent Skills"
+  default_prompt: "Utilise $agent-skill-creator pour créer un Agent Skill portable à partir de cette méthode."
